@@ -1,9 +1,9 @@
 # Welcome to the Portfolio-Generator wiki!
 ## First thing to do after cloning this repo:
-1. Create a file sensitive_email_data.py and place it in myproject directory.
+1. Create a file sensitive_email_data.py and place it in "myproject" directory.
 2. There is a template sensitive_email_data(template).md which includes data to include in sensitive_email_data.py.
 3. Cloned repo will not work unless you provide your secret key.
-4. Create a file secret_keys.py and place it in my project directory.
+4. Create a file secret_keys.py and place it in "myproject" directory.
 5. There is a template for secret_keys.md which includes data to be included in secret_keys.py
 6. Generate a secret key using [Django secret key generator](http://www.miniwebtool.com/django-secret-key-generator/).
 7. Paste the key generated in secret_keys.py created using template.
